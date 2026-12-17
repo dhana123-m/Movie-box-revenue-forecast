@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://movie-box-office-frontend.onrender.com/sitemap.xml

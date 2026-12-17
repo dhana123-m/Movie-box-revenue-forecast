@@ -47,6 +47,11 @@ services:
     runtime: static
     buildCommand: npm ci --prefix frontend && npm run build --prefix frontend
     staticPublishPath: frontend/dist
+    # SPA fallback: React Router handles client-side routes (/forecast, /movies, ...).
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
     envVars:
       - key: VITE_API_BASE_URL
         value: https://movie-box-office-backend.onrender.com/api
